@@ -18,15 +18,16 @@ key = env.get("MINIMAX_API_KEY", "").strip().strip('"').strip("'")
 PROMPT = (
     "Vertical split-screen editorial magazine cover, two distinct panels. "
     "LEFT PANEL (30% of width): solid deep navy background, a clean minimal "
-    "uppercase cyan letter 'E' centered near the top, below it the words "
-    "'LOOK CLOSER.' then 'CLAIM LESS.' in small crisp white sans-serif text. "
+    "uppercase cyan letter 'E' centered in the upper third, large and bold. "
+    "Below it, the words 'LOOK CLOSER.' and 'CLAIM LESS.' in LARGE, BOLD, "
+    "crisp white sans-serif text, clearly legible, each on its own line. "
     "RIGHT PANEL (70% of width): photorealistic dawn scene, a fit person "
     "jogging on a quiet coastal path at sunrise, warm orange light over calm "
     "water, soft morning mist, long shadows, sense of fresh energy and "
     "renewal, cinematic golden-hour light. "
     "The two panels are divided by a thin straight vertical line. "
     "Crisp focus, high detail, professional editorial photography style. "
-    "Text appears ONLY in the left panel."
+    "Text appears ONLY in the left panel and must be large and readable."
 )
 
 payload = {
