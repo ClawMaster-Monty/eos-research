@@ -2,7 +2,7 @@
 # Seed for the EOS Spark Development weekly flow (sparks = starting points, not verdicts)
 
 ## 🧬 Health & Longevity
-1. **Mitochondrial Quality Control & Stem Cell Regeneration** — mitophagy + cellular osmoregulation restore age-related loss in muscle stem cell regenerative capacity (Nature Aging; ScienceDaily 260803011245). Actionable: Urolithin A / polyphenols + taurine.
+1. **Mitochondrial Quality Control & Stem Cell Regeneration** — mitophagy + cellular osmoregulation restore age-related loss in muscle stem cell regenerative capacity (Nature Aging; ScienceDaily 260803011245). Actionable: Urolithin A / polyphenols + taurine. → DEVELOPED 2026-08-08 (deep dive; real source = Hong et al. Cell Stem Cell 2022, PMID 35998641 — Ember's ScienceDaily link 404s; thread + Discord drafted in sparks/2026-08-08-mitophagy-muscle-stem-cells.md).
 2. **Centenarian Proteomic Signatures & Inflammaging Buffers** — ECM protein signatures + anti-inflammatory cytokine ratios buffer systemic inflammation (ScienceDaily 260804101412). Actionable: anti-inflammatory lifestyle.
 
 ## 😴 Recovery & Sleep
