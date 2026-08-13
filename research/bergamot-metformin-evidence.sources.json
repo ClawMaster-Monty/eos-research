@@ -1,0 +1,125 @@
+{
+  "brief": "bergamot-metformin-evidence",
+  "verified_on": "2026-08-13",
+  "sources": [
+    {
+      "citation": 1,
+      "reference_id": "ref1",
+      "claim_ids": [
+        "bergamot_metformin-claim-1",
+        "bergamot_metformin-claim-7"
+      ],
+      "pmid": "37312672",
+      "evidence_level": "Human + in vitro study (Phytother Res 2023)",
+      "claims": [
+        "Citrus bergamia extract effect on lipid profile in a combined in vitro and human study"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 2,
+      "reference_id": "ref2",
+      "claim_ids": [
+        "bergamot_metformin-claim-2"
+      ],
+      "pmid": "31094018",
+      "evidence_level": "Cell-free/in vitro study (2019)",
+      "claims": [
+        "link between AMPK/SIRT1 axis and flavonoid-rich Citrus bergamia juice extract"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 3,
+      "reference_id": "ref3",
+      "claim_ids": [
+        "bergamot_metformin-claim-2"
+      ],
+      "pmid": "31057945",
+      "evidence_level": "Narrative review (2019)",
+      "claims": [
+        "clinical application of bergamot for reducing cardiovascular risk markers"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; resolved title matches the cited paper."
+    },
+    {
+      "citation": 4,
+      "reference_id": "ref4",
+      "claim_ids": [
+        "bergamot_metformin-claim-3"
+      ],
+      "pmid": "42193436",
+      "evidence_level": "In vitro study (Biomedicines 2026)",
+      "claims": [
+        "GLP-1R-associated activity of a phospholipid-formulated bergamot extract in vitro"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 5,
+      "reference_id": "ref5",
+      "claim_ids": [
+        "bergamot_metformin-claim-4"
+      ],
+      "pmid": "42142734",
+      "evidence_level": "Preclinical study (Mol Cell Endocrinol 2026)",
+      "claims": [
+        "powder bergamot juice attenuates skeletal muscle complications in a metabolic-syndrome rat model"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 6,
+      "reference_id": "ref6",
+      "claim_ids": [
+        "bergamot_metformin-claim-4"
+      ],
+      "pmid": "41134766",
+      "evidence_level": "Preclinical study (PLoS One 2025)",
+      "claims": [
+        "anti-inflammatory effect of bergamot leaf extract attenuates cardiac remodeling in obese rats"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 7,
+      "reference_id": "ref7",
+      "claim_ids": [
+        "bergamot_metformin-claim-5"
+      ],
+      "pmid": "27535968",
+      "evidence_level": "Trial design paper (J Gerontol A Biol Sci Med Sci 2016)",
+      "claims": [
+        "TAME trial design and challenges in clinical trials targeting human aging; metformin as candidate"
+      ],
+      "verification_note": "PMID corrected 2026-08-13: prior citation 38283290 resolved to an unrelated paper. Replaced with the actual TAME design publication (Newman JC et al., 2016); reference text updated to match."
+    },
+    {
+      "citation": 8,
+      "reference_id": "ref8",
+      "claim_ids": [
+        "bergamot_metformin-claim-6"
+      ],
+      "pmid": "30501605",
+      "evidence_level": "Randomized placebo-controlled study (2019)",
+      "claims": [
+        "hypoglycemic and hypolipemic effects of lecithin-formulated bergamot polyphenolic fraction in a double-blind RCT"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 9,
+      "reference_id": "ref9",
+      "claim_ids": [
+        "bergamot_metformin-claim-8"
+      ],
+      "url": "https://www.hellopharmacist.com/questions/bergamot-and-metformin-interaction",
+      "evidence_level": "Third-party pharmacy Q&A (HelloPharmacist), not primary literature",
+      "claims": [
+        "bergamot-metformin interaction: limited case reports and theoretical CYP3A4/glucose-lowering synergy risk"
+      ],
+      "verification_note": "URL could not be fetched during the 2026-08-13 pass (connection/DNS failure from this host); identifier retained, verify before next publish cycle. Tertiary source; no PubMed-indexed primary reports located for the interaction claim."
+    }
+  ],
+  "note": "Registry created 2026-08-13. Citations renumbered to first-appearance order (7/8 swapped). One wrong PMID corrected (TAME citation): 38283290 (unrelated paper) replaced by 27535968 (actual TAME design publication) with reference text updated. Reference 9 (HelloPharmacist URL) could not be fetched at pass time; flagged for verification."
+}
