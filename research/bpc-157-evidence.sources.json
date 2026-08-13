@@ -1,0 +1,152 @@
+{
+  "brief": "bpc-157-evidence",
+  "verified_on": "2026-08-13",
+  "sources": [
+    {
+      "citation": 1,
+      "reference_id": "ref1",
+      "claim_ids": [
+        "bpc_157-claim-1"
+      ],
+      "pmid": "8298609",
+      "evidence_level": "Original descriptive overview (Sikiric 1993, J Physiol Paris)",
+      "claims": [
+        "BPC discovery overview; stomach-stress-organoprotection hypothesis"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 2,
+      "reference_id": "ref2",
+      "claim_ids": [
+        "bpc_157-claim-2"
+      ],
+      "pmid": "34267654",
+      "evidence_level": "Narrative review (Front Pharmacol 2021)",
+      "claims": [
+        "BPC 157 stable gastric pentadecapeptide and wound healing across tissues"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 3,
+      "reference_id": "ref3",
+      "claim_ids": [
+        "bpc_157-claim-2"
+      ],
+      "pmid": "30915550",
+      "evidence_level": "Review (Cell Tissue Res 2019)",
+      "claims": [
+        "BPC 157 accelerating musculoskeletal soft tissue healing"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 4,
+      "reference_id": "ref4",
+      "claim_ids": [
+        "bpc_157-claim-2",
+        "bpc_157-claim-3"
+      ],
+      "pmid": "29998800",
+      "evidence_level": "Review (Curr Pharm Des 2018)",
+      "claims": [
+        "BPC 157 compared with standard angiogenic growth factors in tendon, ligament, muscle, bone healing"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 5,
+      "reference_id": "ref5",
+      "claim_ids": [
+        "bpc_157-claim-3"
+      ],
+      "pmid": "27847966",
+      "evidence_level": "Preclinical study (J Mol Med 2017)",
+      "claims": [
+        "pro-angiogenic BPC157 effect associated with VEGFR2 activation and up-regulation in tested models"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 6,
+      "reference_id": "ref6",
+      "claim_ids": [
+        "bpc_157-claim-4",
+        "bpc_157-claim-7"
+      ],
+      "pmid": "40756949",
+      "evidence_level": "Systematic review (HSS J 2025)",
+      "claims": [
+        "emerging use of BPC-157 in orthopaedic sports medicine; evidence base mostly preclinical/case-level"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 7,
+      "reference_id": "ref7",
+      "claim_ids": [
+        "bpc_157-claim-5"
+      ],
+      "pmid": "38675421",
+      "evidence_level": "Review (2024)",
+      "claims": [
+        "BPC 157 pleiotropic beneficial activity and possible relations with neurotransmitter activity"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 8,
+      "reference_id": "ref8",
+      "claim_ids": [
+        "bpc_157-claim-5"
+      ],
+      "pmid": "34380875",
+      "evidence_level": "Review (Neural Regen Res 2022)",
+      "claims": [
+        "BPC 157 and the central nervous system; possible neuroprotective/neurotransmitter interactions"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 9,
+      "reference_id": "ref9",
+      "claim_ids": [
+        "bpc_157-claim-6"
+      ],
+      "pmid": "40005999",
+      "evidence_level": "Literature and patent review (Pharmaceuticals 2025)",
+      "claims": [
+        "multifunctionality and possible medical application of BPC 157; patent landscape"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 10,
+      "reference_id": "ref10",
+      "claim_ids": [
+        "bpc_157-claim-8"
+      ],
+      "pmid": "32334036",
+      "evidence_level": "Preclinical safety evaluation (Regul Toxicol Pharmacol 2020)",
+      "claims": [
+        "preclinical safety evaluation of body protective compound-157 for various wounds"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 11,
+      "reference_id": "ref11",
+      "claim_ids": [
+        "bpc_157-claim-9"
+      ],
+      "pmid": "34324435",
+      "evidence_level": "Case series (Altern Ther Health Med 2021)",
+      "claims": [
+        "intra-articular injection of BPC 157 for multiple types of knee pain; uncontrolled case-level evidence"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    }
+  ],
+  "note": "Registry created 2026-08-13. Citations renumbered to first-appearance order (was 1-11 with 10/11 swapped). Uncited list entries removed per fail-closed gate: Staresinic 2022 Biomedicines muscle review (was ref12) and PCO-02 NCT02637284 safety/PK trial record (was ref13). All sources are peer-reviewed; no ClinicalTrials.gov records remain in the reference list, so no mock-record exposure."
+}
