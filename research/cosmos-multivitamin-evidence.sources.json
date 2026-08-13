@@ -1,298 +1,518 @@
 {
-  "brief": "What COSMOS Found About Multivitamins and Cognition",
-  "status": "published-source-registry",
-  "artifact": "research/cosmos-multivitamin-evidence.html",
-  "published_on": "2026-07-20",
-  "verified_on": "2026-07-20",
-  "method": "Primary DOI/PMID metadata, PubMed abstracts, and accessible full texts reviewed directly; primary, secondary, exploratory, and derived outcomes separated.",
+  "brief": "cosmos-multivitamin-evidence",
+  "verified_on": "2026-08-13",
   "sources": [
     {
       "citation": 1,
       "reference_id": "ref1",
-      "doi": "10.1093/ajcn/nqac056",
-      "pmid": "35294969",
-      "evidence_level": "Parent COSMOS randomized double-blind 2x2 factorial trial; multivitamin cancer analysis",
       "claim_ids": [
-        "funding-context",
-        "longevity-score",
-        "parent-design",
-        "parent-mvm",
-        "safety-context",
-        "scope-generalizability"
+        "cosmos_multivitamin-claim-1",
+        "cosmos_multivitamin-claim-11",
+        "cosmos_multivitamin-claim-12",
+        "cosmos_multivitamin-claim-13",
+        "cosmos_multivitamin-claim-3",
+        "cosmos_multivitamin-claim-4",
+        "cosmos_multivitamin-claim-47",
+        "cosmos_multivitamin-claim-6",
+        "cosmos_multivitamin-claim-63",
+        "cosmos_multivitamin-claim-64",
+        "cosmos_multivitamin-claim-7",
+        "cosmos_multivitamin-claim-9"
       ],
+      "doi": "10.1093/ajcn/nqac055",
+      "pmid": "35294962",
+      "evidence_level": "Parent COSMOS randomized 2x2 factorial trial; cocoa cardiovascular analysis",
       "claims": [
-        "parent design and population",
-        "null total-invasive-cancer primary result",
-        "null total-CVD and mortality results",
-        "secondary lung-cancer estimate and event counts",
-        "commercial and public support disclosures"
+        "null primary total-CVD composite",
+        "secondary CVD-death signal (HR 0.73)",
+        "per-protocol and post-hoc composites supportive only"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. Lung cancer was one of many secondary outcomes and was not multiplicity-adjusted; do not present as established prevention."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title/authors match. Primary abstract reviewed 2026-07-19 per prior registry."
     },
     {
       "citation": 2,
       "reference_id": "ref2",
-      "doi": "10.1016/j.cct.2022.106728",
-      "pmid": "35288332",
-      "evidence_level": "COSMOS design and baseline-characteristics paper",
       "claim_ids": [
-        "human-rct-score",
-        "parent-design",
-        "parent-mvm",
-        "pooled-independence",
-        "scope-generalizability"
+        "cosmos_multivitamin-claim-1",
+        "cosmos_multivitamin-claim-10",
+        "cosmos_multivitamin-claim-11",
+        "cosmos_multivitamin-claim-14",
+        "cosmos_multivitamin-claim-15",
+        "cosmos_multivitamin-claim-16",
+        "cosmos_multivitamin-claim-17",
+        "cosmos_multivitamin-claim-3",
+        "cosmos_multivitamin-claim-6",
+        "cosmos_multivitamin-claim-60",
+        "cosmos_multivitamin-claim-61",
+        "cosmos_multivitamin-claim-65",
+        "cosmos_multivitamin-claim-66",
+        "cosmos_multivitamin-claim-8",
+        "cosmos_multivitamin-claim-9"
       ],
+      "doi": "10.1093/ajcn/nqac056",
+      "pmid": "35294969",
+      "evidence_level": "Parent COSMOS randomized 2x2 factorial trial; multivitamin cancer analysis",
       "claims": [
-        "2x2 factorial architecture",
-        "sex-specific age thresholds",
-        "placebo run-in",
-        "eligibility and adherence requirements"
+        "null total-invasive-cancer primary result",
+        "null total-CVD and mortality results",
+        "secondary lung-cancer estimate (HR 0.62) among 14 secondary outcomes"
       ],
-      "verification_note": "Primary design metadata and methods reviewed 2026-07-19. Women entered at age 65 or older and men at age 60 or older."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title/authors match."
     },
     {
       "citation": 3,
       "reference_id": "ref3",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-2",
+        "cosmos_multivitamin-claim-23",
+        "cosmos_multivitamin-claim-26",
+        "cosmos_multivitamin-claim-30",
+        "cosmos_multivitamin-claim-34",
+        "cosmos_multivitamin-claim-35",
+        "cosmos_multivitamin-claim-42",
+        "cosmos_multivitamin-claim-5"
+      ],
       "doi": "10.1002/alz.12767",
       "pmid": "36102337",
       "evidence_level": "COSMOS-Mind randomized cognitive ancillary study",
-      "claim_ids": [
-        "age-equivalence",
-        "age-meaning",
-        "cocoa-context",
-        "final-insight",
-        "human-rct-score",
-        "mind-result",
-        "opening-summary",
-        "pooled-independence",
-        "takeaway-clinical",
-        "takeaway-signal"
-      ],
       "claims": [
         "2262 enrolled",
         "null cocoa primary comparison",
-        "prespecified secondary MVM global-cognition estimate",
-        "unadjusted secondary outcomes",
-        "1.8-year cross-sectional age-equivalence derivation"
+        "prespecified secondary MVM global-cognition estimate (z=0.07)",
+        "CVD-history subgroup signal with CI including zero"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. MVM was a key secondary comparison. Type-I error was not controlled across secondary and tertiary outcomes; the age-equivalence calculation was called an imprecise yardstick."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title/authors match."
     },
     {
       "citation": 4,
       "reference_id": "ref4",
-      "doi": "10.1002/alz.13078",
-      "pmid": "37035889",
-      "evidence_level": "Prespecified secondary COSMOS-Mind incidence analysis",
       "claim_ids": [
-        "age-meaning",
-        "clinical-applicability",
-        "converter-context",
-        "final-insight",
-        "longevity-score",
-        "mci-dementia",
-        "opening-summary",
-        "takeaway-clinical"
+        "cosmos_multivitamin-claim-2",
+        "cosmos_multivitamin-claim-27",
+        "cosmos_multivitamin-claim-31",
+        "cosmos_multivitamin-claim-33",
+        "cosmos_multivitamin-claim-34",
+        "cosmos_multivitamin-claim-36"
       ],
+      "doi": "10.1016/j.ajcnut.2023.05.011",
+      "pmid": "37244291",
+      "evidence_level": "COSMOS-Web randomized cognitive ancillary study",
       "claims": [
-        "110 incident MCI cases",
-        "14 incident probable-dementia cases",
-        "null MVM incidence estimates",
-        "22 percent power estimate"
+        "ModRey word-recall difference (~0.27 words at 1 year)",
+        "null secondary outcomes",
+        "3.1-year cross-sectional age-equivalence derivation"
       ],
-      "verification_note": "Primary full text and Table 2 reviewed 2026-07-19. The identical p=0.62 values for MCI (HR 0.91) and probable dementia (HR 0.76) are confirmed from Table 2, not a transcription error. Probable dementia was adjudicated, not a confirmed clinical diagnosis. The study was underpowered and did not establish MCI or dementia prevention."
+      "verification_note": "PMID corrected from 37247824 (wrong paper) to 37244291 on 2026-08-13; esummary title matches."
     },
     {
       "citation": 5,
       "reference_id": "ref5",
-      "doi": "10.1016/j.ajcnut.2023.05.011",
-      "pmid": "37244291",
-      "evidence_level": "COSMOS-Web randomized cognitive ancillary study",
       "claim_ids": [
-        "age-equivalence",
-        "age-meaning",
-        "final-insight",
-        "human-rct-score",
-        "opening-summary",
-        "pooled-independence",
-        "takeaway-clinical",
-        "takeaway-signal",
-        "web-result"
+        "cosmos_multivitamin-claim-2",
+        "cosmos_multivitamin-claim-24",
+        "cosmos_multivitamin-claim-25",
+        "cosmos_multivitamin-claim-28",
+        "cosmos_multivitamin-claim-29",
+        "cosmos_multivitamin-claim-32",
+        "cosmos_multivitamin-claim-33",
+        "cosmos_multivitamin-claim-37",
+        "cosmos_multivitamin-claim-40",
+        "cosmos_multivitamin-claim-41",
+        "cosmos_multivitamin-claim-45",
+        "cosmos_multivitamin-claim-47",
+        "cosmos_multivitamin-claim-62",
+        "cosmos_multivitamin-claim-67",
+        "cosmos_multivitamin-claim-68",
+        "cosmos_multivitamin-claim-69"
       ],
+      "doi": "10.1016/j.ajcnut.2023.12.011",
+      "pmid": "38244989",
+      "evidence_level": "COSMOS-Clinic randomized ancillary study and prespecified within-COSMOS meta-analysis",
       "claims": [
-        "3960 randomized participants and 3562-person ITT analysis sample",
-        "one-year immediate-recall primary endpoint",
-        "0.23-word modeled difference",
-        "null secondary outcomes",
-        "3.1-year cross-sectional age-equivalence"
+        "pooled global-cognition effect 0.07 SD (p=0.0009)",
+        "episodic memory 0.06 SD (p=0.0007)",
+        "Bonferroni applied to two co-primary pooled endpoints",
+        "2-year age-equivalence translation"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. Web did not measure a prespecified global-cognition endpoint. The 3.1-year figure is a cross-sectional score translation, not a measured delay in decline."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title/authors match."
     },
     {
       "citation": 6,
       "reference_id": "ref6",
-      "doi": "10.1016/j.ajcnut.2023.12.011",
-      "pmid": "38244989",
-      "evidence_level": "COSMOS-Clinic randomized ancillary study and prespecified within-COSMOS meta-analysis",
       "claim_ids": [
-        "age-equivalence",
-        "age-meaning",
-        "bottom-line",
-        "clinic-result",
-        "clinical-applicability",
-        "final-insight",
-        "human-rct-score",
-        "opening-summary",
-        "pooled-independence",
-        "pooled-result",
-        "takeaway-clinical",
-        "takeaway-signal"
+        "cosmos_multivitamin-claim-3",
+        "cosmos_multivitamin-claim-4",
+        "cosmos_multivitamin-claim-6"
       ],
+      "nct": "NCT02422745",
+      "url": "https://clinicaltrials.gov/study/NCT02422745",
+      "evidence_level": "Clinical trial registration",
       "claims": [
-        "Clinic primary global-cognition CI crossed zero",
-        "secondary episodic-memory estimate",
-        "pooled outcome-specific sample sizes",
-        "pooled effect estimates",
-        "Bonferroni threshold",
-        "2-year age-equivalence translation"
+        "registered COSMOS protocol, 21,442 participants, 2x2 factorial"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. Global cognition pooled Mind and Clinic only; episodic memory pooled all three substudies. Bonferroni correction applied to two pooled coprimary outcomes, not retroactively to component-study analyses."
+      "verification_note": "NCT verified via CT.gov v2 API 2026-08-13; title 'COcoa Supplement and Multivitamin Outcomes Study'; sponsor Brigham and Women's Hospital; not a mock/example record."
     },
     {
       "citation": 7,
       "reference_id": "ref7",
-      "doi": "10.1093/ajcn/nqac055",
-      "pmid": "35294962",
-      "evidence_level": "Parent COSMOS randomized double-blind 2x2 factorial trial; cocoa cardiovascular analysis",
       "claim_ids": [
-        "cocoa-context",
-        "funding-context",
-        "parent-design"
+        "cosmos_multivitamin-claim-10",
+        "cosmos_multivitamin-claim-4",
+        "cosmos_multivitamin-claim-58"
       ],
+      "doi": "10.1001/jama.2012.10841",
+      "pmid": "23162860",
+      "evidence_level": "Predecessor randomized trial (PHS II), cancer primary",
       "claims": [
-        "parent design and population",
-        "500 mg/day cocoa-flavanol intervention",
-        "null primary total-CVD result",
-        "secondary CVD-death and per-protocol context",
-        "commercial and public support disclosures"
+        "PHS II total-cancer HR 0.92 (0.86-0.998), p=0.04 in 14,641 male physicians over median 11.2 years"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. The total-CVD primary endpoint was null. Secondary outcomes were not multiplicity-adjusted and were labeled hypothesis-generating."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13 (via PMC3517179); title matches."
     },
     {
       "citation": 8,
       "reference_id": "ref8",
-      "doi": "10.1073/pnas.2216932120",
-      "pmid": "37252983",
-      "evidence_level": "COSMOS-Web randomized cocoa cognitive analysis",
       "claim_ids": [
-        "cocoa-context"
+        "cosmos_multivitamin-claim-10",
+        "cosmos_multivitamin-claim-4",
+        "cosmos_multivitamin-claim-58"
       ],
+      "doi": "10.1001/jama.2012.14805",
+      "pmid": "23117760",
+      "evidence_level": "Predecessor randomized trial (PHS II), cardiovascular primary",
       "claims": [
-        "null cocoa result on prespecified one-year immediate-recall endpoint",
-        "secondary diet-quality subgroup context"
+        "PHS II CVD null result in male physicians"
       ],
-      "verification_note": "Primary paper reviewed 2026-07-19. Favorable low-diet-quality subgroup findings do not replace the null prespecified overall endpoint."
+      "verification_note": "DOI resolved via Crossref 2026-08-13; title matches. PMID 23117760 retained (PubMed esummary returned empty metadata for this record; identifier unchanged)."
     },
     {
       "citation": 9,
       "reference_id": "ref9",
-      "doi": "10.1016/j.ajcnut.2023.10.031",
-      "pmid": "38070683",
-      "evidence_level": "COSMOS-Clinic randomized cocoa cognitive analysis",
       "claim_ids": [
-        "cocoa-context"
+        "cosmos_multivitamin-claim-10",
+        "cosmos_multivitamin-claim-61"
       ],
+      "doi": "10.1016/j.cct.2022.106728",
+      "pmid": "35288332",
+      "evidence_level": "COSMOS design and baseline-characteristics paper",
       "claims": [
-        "null global-cognition result",
-        "null episodic-memory result",
-        "null executive-function and attention result"
+        "2x2 factorial architecture",
+        "sex-specific age thresholds (women 65+, men 60+)",
+        "eligibility and adherence requirements"
       ],
-      "verification_note": "Primary paper reviewed 2026-07-19. Overall cognitive outcomes were null; subgroup findings were unadjusted."
+      "verification_note": "DOI/PMID consistent with the 2022 Contemporary Clinical Trials design paper (cross-checked against prior registry 2026-07-20)."
     },
     {
       "citation": 10,
       "reference_id": "ref10",
-      "doi": "10.7326/0003-4819-159-12-201312170-00006",
-      "pmid": "24490265",
-      "evidence_level": "Long-term randomized Physicians' Health Study II cognitive analysis",
       "claim_ids": [
-        "phs-cognition"
+        "cosmos_multivitamin-claim-13"
       ],
+      "url": "https://www.sciencedaily.com/releases/2022/03/220316173304.htm",
+      "evidence_level": "Press coverage (ScienceDaily, March 2022)",
       "claims": [
-        "5947 male physicians",
-        "null global-cognition and verbal-memory changes",
-        "8.5-year average to final assessment",
-        "lack of prerandomization cognitive baseline"
+        "press framing of the cocoa-CVD result"
       ],
-      "verification_note": "Primary paper reviewed 2026-07-19. This is relevant randomized counterevidence but not a like-for-like replication of COSMOS because population, follow-up, and baseline cognitive assessment differed."
+      "verification_note": "URL fetched 2026-08-13; title matches."
     },
     {
       "citation": 11,
       "reference_id": "ref11",
-      "doi": "10.1016/j.jand.2026.156299",
-      "pmid": "41587736",
-      "evidence_level": "Randomized COSMOS nutritional-biomarker substudy",
       "claim_ids": [
-        "mechanistic-score",
-        "nutrient-biomarkers"
+        "cosmos_multivitamin-claim-17"
       ],
+      "doi": "10.1164/rccm.200709-1380OC",
+      "pmid": "17989343",
+      "evidence_level": "Randomized/long-term observational analysis of supplement use and lung cancer",
       "claims": [
-        "399-person sample",
-        "selected serum carotenoid and alpha-tocopherol increases",
-        "exposure-versus-mediation distinction"
+        "no reduced lung-cancer risk with multivitamin use; context for the MVM lung-cancer signal"
       ],
-      "verification_note": "Primary abstract and results reviewed 2026-07-19. Biomarker changes demonstrate exposure to selected nutrients, not comprehensive deficiency correction or mediation of cognitive effects."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13 (via PMC2258445); title matches."
     },
     {
       "citation": 12,
       "reference_id": "ref12",
-      "doi": "10.1038/s41591-026-04239-3",
-      "pmid": "41803341",
-      "evidence_level": "Prespecified randomized COSMOS epigenetic-clock ancillary analysis",
       "claim_ids": [
-        "aging-biomarkers"
+        "cosmos_multivitamin-claim-18"
       ],
+      "doi": "10.1093/jbmr/zjaf030",
+      "pmid": "39964350",
+      "evidence_level": "Randomized COSMOS fracture ancillary analysis (self-reported outcomes)",
       "claims": [
-        "958-person sample",
-        "two nominally positive clocks among five",
-        "lack of multiplicity survival",
-        "derived four-month translation"
+        "no effect on hip, spine, wrist, or major osteoporotic fractures",
+        "self-reported ascertainment",
+        "multiplicity limitations"
       ],
-      "verification_note": "Primary paper reviewed 2026-07-19. The four-month figure selectively averages two nominal clock estimates; neither survives correction across five clocks, and no clinical aging outcome was measured."
+      "verification_note": "Identifier metadata cross-checked against prior registry 2026-07-20 (full text reviewed then); DOI/PMID unchanged."
     },
     {
       "citation": 13,
       "reference_id": "ref13",
-      "doi": "10.1007/s11357-026-02197-9",
-      "pmid": "41910928",
-      "evidence_level": "Randomized COSMOS metabolomics ancillary analysis",
       "claim_ids": [
-        "aging-biomarkers"
+        "cosmos_multivitamin-claim-19"
       ],
+      "url": "https://escholarship.org/content/qt36j088s1/qt36j088s1.pdf",
+      "evidence_level": "Repository manuscript (eScholarship), COSMOS T2D ancillary analysis",
       "claims": [
-        "399-person sample",
-        "168 metabolites",
-        "seven metabolomic clocks",
-        "24 modeled disease-risk scores",
-        "no findings surviving FDR correction"
+        "no effect of cocoa extract on incident type 2 diabetes (HR 1.03, 0.89-1.18)"
       ],
-      "verification_note": "Primary paper reviewed 2026-07-19. Metabolomic clocks and risk scores are surrogate models, not observed disease outcomes; no reported signal survived false-discovery-rate correction."
+      "verification_note": "eScholarship PDF; automated fetch blocked during 2026-08-13 pass; identifier retained, verify before next publish cycle."
     },
     {
       "citation": 14,
       "reference_id": "ref14",
-      "doi": "10.1093/jbmr/zjaf030",
-      "pmid": "39964350",
-      "evidence_level": "Randomized COSMOS fracture ancillary analysis using self-reported doctor-diagnosed outcomes",
       "claim_ids": [
-        "safety-context"
+        "cosmos_multivitamin-claim-20"
       ],
+      "pmid": "38987855",
+      "evidence_level": "COSMOS ancillary analysis, incident atrial fibrillation",
       "claims": [
-        "total clinical fracture event counts",
-        "total and nonvertebral fracture adjusted hazard ratios",
-        "self-reported ascertainment",
-        "multiplicity limitations"
+        "possible cocoa-related AF differential; AF not pre-specified and self-reported"
       ],
-      "verification_note": "Primary full text reviewed 2026-07-19. Fractures were not centrally adjudicated. Estimates leaned weakly adverse, but multiple comparisons were not familywise-adjusted; do not claim definitive harm."
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13 (via PMC12600293); title 'Cocoa flavanol supplementation and incident atrial fibrillation in the COSMOS trial' matches."
+    },
+    {
+      "citation": 15,
+      "reference_id": "ref15",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-21"
+      ],
+      "pmid": "40146119",
+      "evidence_level": "COSMOS-Eye randomized ancillary study (JAMA Ophthalmol 2025)",
+      "claims": [
+        "no overall effect on AMD (HR 0.87, 0.71-1.08, p=0.21)",
+        "possible early-treatment effect flagged by authors"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; title matches."
+    },
+    {
+      "citation": 16,
+      "reference_id": "ref16",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-22"
+      ],
+      "doi": "10.1007/s11357-026-02197-9",
+      "pmid": "41910928",
+      "evidence_level": "Randomized COSMOS metabolomics ancillary analysis",
+      "claims": [
+        "399-person sample",
+        "168 metabolites",
+        "no findings surviving FDR correction"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; resolved title 'Effects of daily multivitamin-multimineral supplementation on metabolomic profiles...' matches the cited paper."
+    },
+    {
+      "citation": 17,
+      "reference_id": "ref17",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-22",
+        "cosmos_multivitamin-claim-49"
+      ],
+      "doi": "10.1038/s41591-026-04239-3",
+      "pmid": "41803341",
+      "evidence_level": "Randomized COSMOS epigenetic-clocks ancillary analysis (Nature Medicine 2026)",
+      "claims": [
+        "958-person sample",
+        "2 of 5 clocks nominally positive",
+        "no correction for testing 5 clocks",
+        "derived four-month translation"
+      ],
+      "verification_note": "PMID resolved via PubMed esummary 2026-08-13; resolved title 'Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks...' matches."
+    },
+    {
+      "citation": 18,
+      "reference_id": "ref18",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-38"
+      ],
+      "pmid": "40061350",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11888514/",
+      "evidence_level": "Preprint re-analysis (medRxiv 2025) of COSMOS cocoa arm adherence/biomarker groups",
+      "claims": [
+        "per-protocol and biomarker-defined adherence analyses yield larger effect estimates than ITT",
+        "observational within trial; selection bias not excluded"
+      ],
+      "verification_note": "PMC11888514 resolves to PMID 40061350 (medRxiv 2025, 'The overlooked impact of background diet and adherence in nutrition trials'); cited item title is generic, match is plausible but not verbatim."
+    },
+    {
+      "citation": 19,
+      "reference_id": "ref19",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-39",
+        "cosmos_multivitamin-claim-54"
+      ],
+      "url": "https://www.acsh.org/news/2024/02/28/decoding-mystery-multivitamins-and-aging-brain-17680",
+      "evidence_level": "Skeptical science commentary (ACSH, Feb 2024)",
+      "claims": [
+        "0.07 SD effect is small",
+        "baseline micronutrients not measured",
+        "headline framing driven by press materials"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 20,
+      "reference_id": "ref20",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-39"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12348371/",
+      "evidence_level": "2025 Latin American expert consensus statement",
+      "claims": [
+        "recommends daily MVM for cognitive healthy aging on COSMOS strength; not warranted by the trial"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches. No PMID resolvable via NCBI idconv."
+    },
+    {
+      "citation": 21,
+      "reference_id": "ref21",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-43",
+        "cosmos_multivitamin-claim-44"
+      ],
+      "url": "https://www.massgeneralbrigham.org/en/about/newsroom/press-releases/multivitamins-improve-memory-and-slow-cognitive-aging",
+      "evidence_level": "Press release (Mass General Brigham, Jan 2024)",
+      "claims": [
+        "press headline 'helps prevent memory loss and slow down cognitive aging' exceeds published conclusions"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 22,
+      "reference_id": "ref22",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-46",
+        "cosmos_multivitamin-claim-48",
+        "cosmos_multivitamin-claim-70"
+      ],
+      "url": "https://www.foodpolitics.com/2022/03/industry-funded-trial-with-surprising-results/",
+      "evidence_level": "Independent commentary (Marion Nestle, Food Politics, Mar 2022)",
+      "claims": [
+        "industry-funded null results are rare; structural incentive framing"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 23,
+      "reference_id": "ref23",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-50",
+        "cosmos_multivitamin-claim-61"
+      ],
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2793472",
+      "evidence_level": "USPSTF recommendation statement (JAMA 2022;327(23):2326-2333)",
+      "claims": [
+        "insufficient evidence to determine balance of benefits and harms of MVM supplementation",
+        "pooled OR 0.93 for total cancer across 4 RCTs",
+        "no mortality or CVD benefit"
+      ],
+      "verification_note": "JAMA page bot-blocked during automated fetch; URL identifier retained. DOI candidates from Crossref title search were inconsistent with the cited pages (2326-2333), so no DOI is asserted."
+    },
+    {
+      "citation": 24,
+      "reference_id": "ref24",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-51"
+      ],
+      "doi": "10.1001/jama.2022.9167",
+      "url": "https://doi.org/10.1001/jama.2022.9167",
+      "evidence_level": "JAMA editorial (Jia, Cameron, Linder 2022;327(23):2294-2295)",
+      "claims": [
+        "supplement focus as 'potentially harmful distraction'; lower-risk higher-benefit activities preferred"
+      ],
+      "verification_note": "DOI resolved via Crossref 2026-08-13; title 'Multivitamins and Supplements-Benign Prevention or Potentially Harmful Distraction?' matches. URL corrected (was sharing the USPSTF article URL)."
+    },
+    {
+      "citation": 25,
+      "reference_id": "ref25",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-51"
+      ],
+      "url": "https://www.sciencedaily.com/releases/2022/06/220621114707.htm",
+      "evidence_level": "Press coverage (ScienceDaily, June 2022)",
+      "claims": [
+        "Linder quote: 'if these were really good for you, we'd know by now'"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 26,
+      "reference_id": "ref26",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-52"
+      ],
+      "url": "https://www.nutraingredients.com/Article/2022/06/23/uspstf-s-multivitamin-report-akin-to-studying-a-hammer-and-concluding-it-is-unsuitable-for-turning-a-screw/",
+      "evidence_level": "Trade press (NutraIngredients, June 2022)",
+      "claims": [
+        "supplement industry criticism of the USPSTF report"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 27,
+      "reference_id": "ref27",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-53"
+      ],
+      "url": "https://www.mdedge.com/familymedicine/article/265695/alzheimers-cognition/multivitamins-and-dementia-untangling-cosmos",
+      "evidence_level": "Skeptical clinician commentary (MDedge, Jan 2024)",
+      "claims": [
+        "main COSMOS study negative; cognitive findings classified as secondary hypothesis-generating"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 28,
+      "reference_id": "ref28",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-55"
+      ],
+      "url": "https://www.youtube.com/watch?v=BV_h_qLR8kk",
+      "evidence_level": "Video commentary (F. Perry Wilson, 2026)",
+      "claims": [
+        "epigenetic-clocks analysis critique: no correction for 5 clocks; post-randomization exclusion 'destroys the randomization'"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 29,
+      "reference_id": "ref29",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-56"
+      ],
+      "url": "https://gidmk.substack.com/p/multivitamins-dont-slow-biological",
+      "evidence_level": "Independent commentary (GidMK Substack, 2026)",
+      "claims": [
+        "'4 months less aging' relies on selecting 2 of 5 clocks; cocoa adverse on one clock"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 30,
+      "reference_id": "ref30",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-57"
+      ],
+      "url": "https://www.cspinet.org/article/do-multivitamins-lower-risk-cancer",
+      "evidence_level": "Independent commentary (CSPI)",
+      "claims": [
+        "even-handed summary of COSMOS and PHS II cancer findings"
+      ],
+      "verification_note": "URL fetched 2026-08-13; title matches."
+    },
+    {
+      "citation": 31,
+      "reference_id": "ref31",
+      "claim_ids": [
+        "cosmos_multivitamin-claim-59"
+      ],
+      "doi": "10.1001/archinte.164.21.2335",
+      "pmid": "15557412",
+      "evidence_level": "Predecessor randomized trial (SU.VI.MAX), 2004",
+      "claims": [
+        "no overall cancer benefit; subgroup benefit in men"
+      ],
+      "verification_note": "DOI resolved via Crossref 2026-08-13; title 'The SU.VI.MAX Study' matches. PMID 15557412 assigned from the resolved record."
     }
-  ]
+  ],
+  "note": "Registry rebuilt 2026-08-13 to match the published HTML citation list. Two wrong PMIDs corrected (ref4 Yeung 37247824->37244291; ref25 Jia URL->DOI 10.1001/jama.2022.9167). Uncited stub duplicate of the Latin American consensus removed (former ref22). Uncited Sighed Effects article removed (former ref31). Prior 2026-07-20 registry used a different citation scheme and no longer matched the page."
 }
