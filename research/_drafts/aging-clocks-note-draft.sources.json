@@ -1,0 +1,102 @@
+{
+  "brief": "aging-clocks-note-draft",
+  "status": "draft-not-approved",
+  "verified_on": "2026-09-21",
+  "verification_method": "Europe PMC search and record endpoints; open-access full text read where available (Tian 2026 PMC13472952, Andrews 2026 PMC13112187). Every figure in the draft was read in the fetched record or full text, not from a press summary.",
+  "sources": [
+    {
+      "citation": 1,
+      "reference_id": "ref1",
+      "claim_ids": ["aging_clocks-claim-1", "aging_clocks-claim-2", "aging_clocks-claim-3"],
+      "pmid": "42332142",
+      "doi": "10.1038/s41591-026-04448-w",
+      "evidence_level": "Prospective observational cohort (Nature Medicine 2026)",
+      "claims": [
+        "PhenoAge-defined age gap increases across birth cohorts",
+        "Per standard deviation age gap and early-onset solid cancer risk, HR 1.08 (1.03 to 1.13)",
+        "Top versus bottom tertile of age gap, HR 1.15 (1.03 to 1.28)",
+        "Organ-specific: immune aging and early-onset lung cancer HR 1.89 (1.20 to 2.97), adipose tissue aging and early-onset colorectal cancer HR 1.60 (1.11 to 2.32)"
+      ],
+      "participants": "154,169 UK Biobank participants under 55 at baseline, 2006 to 2021; partial validation in 10,262 All of Us participants, 2010 to 2022",
+      "verification_note": "PMID and DOI resolved 2026-09-21; full text read at PMC13472952. Figures quoted (23% of a standard deviation for birth cohorts 1965-1974 vs 1950-1954, HR 1.08 per SD, HR 1.15 top vs bottom tertile, organ-specific HRs) confirmed verbatim in the full text tables and results. Note the tertile contrast is labelled as such in the draft, since the digest version presented 15 percent without the comparison."
+    },
+    {
+      "citation": 2,
+      "reference_id": "ref2",
+      "claim_ids": ["aging_clocks-claim-4"],
+      "pmid": "42612635",
+      "doi": "10.1016/j.ccell.2026.07.018",
+      "evidence_level": "Commentary (Cancer Cell 2026)",
+      "claims": ["Biological age as an integrative marker of physiological dysregulation; pairing aging clocks with mutational signatures as a research direction"],
+      "verification_note": "PMID and DOI resolved 2026-09-21; abstract read. Framed in the draft explicitly as a research agenda, not a clinical tool."
+    },
+    {
+      "citation": 3,
+      "reference_id": "ref3",
+      "claim_ids": ["aging_clocks-claim-1", "aging_clocks-claim-5"],
+      "pmid": "42037549",
+      "doi": "10.1111/acel.70507",
+      "evidence_level": "Randomized single-blinded 2x2 factorial trial, secondary analysis (Aging Cell 2026)",
+      "claims": [
+        "Four week dietary manipulation of protein source and macronutrient ratio alters Klemera-Doubal delta age",
+        "Omnivorous high carbohydrate group showed significant reduction versus the high fat reference diet; vegetarian arms reduced but not all reached significance",
+        "Authors' caution against reading the change as biological age reversal"
+      ],
+      "participants": "104 participants aged 65 to 75 from the Nutrition for Healthy Living study; 34 male, 70 female with complete biomarker data",
+      "verification_note": "PMID and DOI resolved 2026-09-21; full text read at PMC13112187. Protein held at 14 percent of energy in all four arms; high fat 37 to 41 percent of energy from fat, high carbohydrate 53 percent. Biomarker sets of 9, 7 and 15 markers (the draft's correction of the digest's '20 biomarkers'). Caution sentence quoted verbatim from the abstract and discussion. Significant arm confirmed as omnivorous high carbohydrate."
+    },
+    {
+      "citation": 4,
+      "reference_id": "ref4",
+      "claim_ids": ["aging_clocks-claim-6"],
+      "pmid": "42527728",
+      "doi": "10.1007/s11357-026-02443-0",
+      "evidence_level": "Pilot feasibility study, exploratory outcomes (GeroScience 2026)",
+      "claims": ["Four week tree nut and olive oil intervention in metabolic syndrome produced no significant change in epigenetic aging"],
+      "participants": "34 adults aged 48 to 81 with metabolic syndrome; adherence above 95 percent",
+      "verification_note": "PMID and DOI resolved 2026-09-21; abstract read. Not open access, so this note rests on the abstract. Used in the draft only as a null counterpoint with its design and population stated."
+    },
+    {
+      "citation": 5,
+      "reference_id": "ref5",
+      "claim_ids": ["aging_clocks-claim-7"],
+      "pmid": "42481916",
+      "doi": "10.1111/acel.70638",
+      "evidence_level": "Three independent intervention studies, epigenetic clock comparison (Aging Cell 2026)",
+      "claims": ["Nicotinamide riboside associated with reduced muscle epigenetic age acceleration while high-intensity interval training increased pace of aging on DunedinPACE"],
+      "verification_note": "PMID and DOI resolved 2026-09-21; abstract read. Seven clocks assessed; the draft names PCHannum, MEAT and DunedinPACE as the clocks where the nicotinamide riboside association was seen, per the abstract."
+    },
+    {
+      "citation": 6,
+      "reference_id": "ref6",
+      "claim_ids": ["aging_clocks-claim-8"],
+      "pmid": "42629322",
+      "doi": "10.1146/annurev-nutr-062322-025848",
+      "evidence_level": "Narrative review (Annual Review of Nutrition 2026)",
+      "claims": ["Nutritional strategies associated with reduced biological age in some populations and platforms; translation challenges, heterogeneous responses, heterogeneous organ-level aging"],
+      "verification_note": "PMID and DOI resolved 2026-09-21; abstract read. The draft attributes these statements to the review rather than stating them as established fact."
+    },
+    {
+      "citation": 7,
+      "reference_id": "ref7",
+      "claim_ids": ["aging_clocks-claim-10"],
+      "pmid": "42294891",
+      "doi": "10.1172/jci205777",
+      "evidence_level": "Review (Journal of Clinical Investigation 2026)",
+      "claims": ["Biological age measurement families differ: functional markers and composite scores in early models, molecular profiling with machine learning in newer models"],
+      "verification_note": "PMID and DOI resolved 2026-09-21; abstract opening read. Cited only for the measurement taxonomy sentence."
+    }
+  ],
+  "missing_sources": [
+    {
+      "claim_ids": ["aging_clocks-claim-9"],
+      "claim_text": "No trial has shown that lowering a biological age score changes disease outcomes, including cancer risk.",
+      "search_performed": "Europe PMC queries for biological or epigenetic age as an intervention endpoint linked to disease outcomes, 2025 to 2026; also reviewed as part of the Tian and Andrews records, neither of which reports an intervention-outcome linkage.",
+      "finding": "No controlled trial linking a change in any biological age measure to a disease outcome was located. Near misses recorded for transparency: semaglutide reduced epigenetic aging in a post hoc analysis of a 32 week randomized trial in HIV-associated lipohypertrophy (PMID 42156721), where epigenetic aging was not a pre-specified endpoint and no disease outcome was tested; and the muscle study in reference 5, which reports clock changes only. Stated in the draft as an absence of evidence, with the semaglutide example available if a reviewer wants it named."
+    }
+  ],
+  "notes_for_review": [
+    "This is a note draft in markdown. If it becomes a site page it needs the HTML treatment, a wired source registry, and a verify.py run against the production base path before commit.",
+    "The public byline must not claim review before sign-off."
+  ]
+}

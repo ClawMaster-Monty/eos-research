@@ -73,10 +73,19 @@ Not treated as a defect. The digest's "this past week" refers to the report wind
 
 1. **Rapamycin and APOE4:** DEVELOPED. `2026-11-07-rapamycin-apoe4-cerebral-blood-flow.md`, Precision pillar.
 2. **Liver sinusoidal endothelium:** HELD as a Wiki concept. `2026-11-07-wiki-concept-liver-amyloid-clearance.md`. Genuine finding, rat and drug only, and it does not earn a channel slot this week.
-3. **Cumulative BMI:** HELD as a truth note. `2026-11-07-bmi-cumulative-cognition-note.md`. The topic is worth a piece later; the digest's version is not publishable.
+3. **Cumulative BMI:** DEVELOPED 2026-11-14. `2026-11-14-bmi-cognition-timescale.md`, Longevity pillar, `#longevity-science`. Was held as a truth note (`2026-11-07-bmi-cumulative-cognition-note.md`, which remains the numeric reference and is superseded as the deliverable). Both primaries re-fetched and re-read 2026-11-14 before drafting; the lag table, the Table 2 null main effect and the mean caBMI of 27.7 all confirmed from the open-access full text. The piece keeps the observational framing: eight-year lag, per-100-unit scaling, and the CLSA inverted U as counterweight.
 4. **HGF nitration:** DEVELOPED. `2026-11-07-super-hgf-muscle-nitration.md`, Fitness pillar. The antioxidant contradiction is the story.
 
 Nothing has been posted. All four artifacts await Monty's approval.
+
+## Post-digest disposition (2026-11-14 flow)
+
+No digest file was saved to `research/_drafts/sparks/` for 14 Nov 2026. `ls` on the folder returns 2026-11-07 as the newest entry, and no digest-shaped file exists anywhere under `eos-research/` with a 14 Nov date. Rather than idle, the flow developed the one item on this digest that was still open.
+
+- **Cumulative BMI and cognitive decline (item 3):** DEVELOPED 2026-11-14. Draft at `2026-11-14-bmi-cognition-timescale.md`. BlueSky thread, 6 posts, 204 to 287 graphemes each, and a `#longevity-science` conversation seed of 267 body words with 3 questions. Zero em-dashes in either deliverable. The spine is the timescale, not the verdict: the association is reported per 100 units of a measure whose cohort mean is 27.7, the per-point estimate is about 0.00003 SD per year, the signal peaks at an eight-year lag, and at the two-year window memory and executive function were null. The CLSA cohort (40,232 participants) supplies the counterweight, an inverted U with 3.22 times the odds of MCI for being underweight and no relationship between BMI change and cognition change over three years. Not posted, awaiting approval.
+- **Remaining open item:** the liver sinusoidal endothelium result (item 2) stays a Wiki concept. Cinaciguat, aged rats, no human data, no member action. Not a spark for a channel.
+
+If a digest for 14 Nov arrives late, its items should be assessed against existing coverage: cognitive aging and BMI (this flow), GLP-1 withdrawal and weight regain (the 14 Nov wildcard), rapamycin and APOE4 (7 Nov), cold water immersion (7 Nov), sauna (1 Nov), and weekly training distribution (24 Oct).
 
 ## Tooling
 
