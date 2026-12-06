@@ -50,6 +50,25 @@ A brief that says "no trials exist" must first say which registries were searche
 
 Regulatory approval is reported as a fact and never used to close an argument. "FDA approved" and "not FDA approved" are both non-answers to whether something works, in opposite directions: the first imports a regulator's risk-benefit judgment into an efficacy claim, the second dismisses a compound by its paperwork. The evidence standard is identical either way.
 
+## Field reports as a graded source (2026-12-06)
+
+Monty's standard: evidence first, and some of that evidence is anecdotal. The published base is not a monolith, and it is not automatically superior.
+
+A field report is admissible in a registry when it states:
+
+- `agent` — what was taken or done, with dose or load and route
+- `duration` — dates, not "a few weeks"
+- `outcome` — what changed, measured where possible rather than remembered
+- `confounders` — what else changed in the window: diet, sleep, training, other compounds, season, medication
+- `reversal` — what happened on stopping, if anything
+- `n` — one person, or a small set with the same protocol
+
+It is cited as `evidence_level: "structured field report"` and can support exactly one kind of sentence: "this happened to this person or this group across this window". It cannot support prevalence, efficacy rates, safety rates, dosing recommendations, or causation. Those need the tiers above it.
+
+Unstructured anecdote may appear as a lead that sent us looking. It does not appear in a registry.
+
+The person keeping dates, doses and confounders is running the same design a trial runs, with less money and no control arm. That deserves a tier, not a tolerance.
+
 ## Required publication command
 
 Run this before publishing, committing, or describing a brief as verified:
