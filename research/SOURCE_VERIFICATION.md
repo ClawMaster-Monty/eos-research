@@ -16,6 +16,40 @@ Each in-text citation used by the brief must have one registry record containing
 - `claim_ids` — the exact rendered `data-claim-id` values supported by the source
 - `verification_note` — confirmation that the primary source was checked
 
+## Funding provenance (required for new briefs from 2026-12-06)
+
+A study is not weaker because a company paid for it, and it is not stronger because a company did not. It is weaker when the reader is not told. Every registry record carries:
+
+- `funding` — the named funder(s), as stated in the paper. `"none declared"` and `"not stated"` are valid values and must not be guessed.
+- `funder_role` — one of `designed_and_analysed`, `supplied_drug_only`, `funded_only`, `independent`, `mixed`, `not_stated`. The distinction is the point: a sponsor that supplied drug and took no part in conduct is a different claim from a sponsor that ran the statistics.
+- `independence_check` — whether an independent replication existed at the time of writing: `yes_with_citation`, `no_known`, `conflicting`.
+- `registry_country` — where the evidence came from: trial registry and country, or cohort country.
+
+Rules:
+
+1. **Label, do not exclude.** Excluding industry-funded work would remove almost every pivotal drug trial in existence, including the trials that define what tirzepatide and retatrutide actually do. The failure mode to avoid is uncited repetition of a sponsor's framing, not the existence of a sponsor.
+2. **Name the role, not just the name.** "Funded by X" is weaker than "X supplied the drug and had no role in conduct" when that is what the paper says.
+3. **Independent replication is the test.** Where the only evidence is a single sponsor-run trial, the sentence that uses it says so.
+4. **`not stated` is an acceptable entry and an unacceptable silence.** If the funding statement is missing, record that. Do not leave the field out.
+
+## Source geography (required for new briefs from 2026-12-06)
+
+US and English-language literature over-represents US and English-language populations. Every brief records where its evidence came from, and says so when the body of evidence is single-country.
+
+Search at minimum before concluding a literature is thin:
+
+- WHO ICTRP, which consolidates registries worldwide
+- EU Clinical Trials Register, plus national registers: ANZCTR, CTRI (India), jRCT (Japan), IRCT (Iran), ChiCTR (China), ISRCTN
+- SciELO and J-STAGE for Latin American and Japanese journals
+- medRxiv and Research Square for preprints, labelled as preprints
+- Europe PMC with non-English queries where the topic is regional
+
+A brief that says "no trials exist" must first say which registries were searched and in which languages.
+
+## Regulatory status
+
+Regulatory approval is reported as a fact and never used to close an argument. "FDA approved" and "not FDA approved" are both non-answers to whether something works, in opposite directions: the first imports a regulator's risk-benefit judgment into an efficacy claim, the second dismisses a compound by its paperwork. The evidence standard is identical either way.
+
 ## Required publication command
 
 Run this before publishing, committing, or describing a brief as verified:
